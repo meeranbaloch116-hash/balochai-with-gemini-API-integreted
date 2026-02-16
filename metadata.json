@@ -1,0 +1,7 @@
+{
+  "name": " Balochi AI ",
+  "description": "A comprehensive Balochi AI assistant that helps users speak Balochi, learn about Balochistan's rich culture, and generate traditional heritage art using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
